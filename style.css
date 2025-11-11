@@ -42,7 +42,7 @@ body {
   justify-content: center;
   width: 100%;
   height: 100%;
-  max-height: calc(100vh-10vh);
+  max-height: 90vh;
   padding: 0 20px;
 }
 
